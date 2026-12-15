@@ -1,8 +1,8 @@
 ### 👋 Hi, I'm Mathias
 
 - 👨 &nbsp; I'm a software development enthusiast and newbie
-- 💼 &nbsp; Currently working as personal trainer, but looking to start in tech
-- 📖 &nbsp; Learning Front - and Back End Development
+- 💼 &nbsp; Currently working as functional analyst, experimenting with creating my own apps
+- 📖 &nbsp; Always learning 
 
 ### 🛠 Tech Stack
 
